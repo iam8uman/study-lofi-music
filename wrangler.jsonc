@@ -1,0 +1,11 @@
+{
+    "$schema": "node_modules/wrangler/config-schema.json",
+    "name": "study-lofi-music",
+    "compatibility_date": "2026-12-01",
+    // Static site: Workers serves the build output directly, no server code.
+    "assets": {
+        "directory": "out",
+        "not_found_handling": "404-page"
+    },
+    "routes": [{ "pattern": "study.sumansharma.info.np", "custom_domain": true }]
+}
